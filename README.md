@@ -8,7 +8,7 @@ https://github.com/XiaoHaiSly/openwrt-packages.git
 
 https://github.com/LiBwrt/LibWrt.git
 
-https://github.com/VIKINGYFY/immortalwrt.git
+https://github.com/immortalwrt/immortalwrt.git
 
 # 固件简要说明
 
