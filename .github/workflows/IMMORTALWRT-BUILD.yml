@@ -2,7 +2,7 @@
 # Copyright (C) 2026 VIKINGYFY
 
 #CI项目
-name: VIKINGYFY-QCA-MTK
+name: ImmortalWrt
 
 #CI计划
 on:
@@ -35,8 +35,8 @@ jobs:
       #max-parallel: 3
       matrix:
         CONFIG: [IPQ60XX, IPQ807X, MEDIATEK]
-        SOURCE: [VIKINGYFY/immortalwrt]
-        BRANCH: [owrt]
+        SOURCE: [immortalwrt/immortalwrt]
+        BRANCH: [master]
         include:
           #编译用户态插件（同架构通用）
           - CONFIG: IPQ60XX
