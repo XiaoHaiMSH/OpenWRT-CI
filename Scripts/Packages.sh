@@ -76,6 +76,7 @@ UPDATE_PACKAGE "node" "nxhack/openwrt-node-packages" "master"
 UPDATE_PACKAGE "luci-app-wolultra" "VIKINGYFY/packages" "main" "pkg"
 UPDATE_PACKAGE "luci-app-upnp" "VIKINGYFY/packages" "main" "pkg"
 UPDATE_PACKAGE "miniupnpd" "VIKINGYFY/packages" "main" "pkg"
+UPDATE_PACKAGE "luci-app-diskmanager" "VIKINGYFY/packages" "main" "pkg"
 
 UPDATE_PACKAGE "diskman" "sbwml/luci-app-diskman" "main"
 UPDATE_PACKAGE "mosdns" "sbwml/luci-app-mosdns" "v5" "" "v2dat"
