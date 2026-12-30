@@ -2,7 +2,7 @@
 # Copyright (C) 2026 VIKINGYFY
 
 #CI项目
-name: LIBWRT-QCA
+name: ImmortalWrt-QCA
 
 #CI计划
 on:
@@ -35,7 +35,7 @@ jobs:
       #max-parallel: 3
       matrix:
         CONFIG: [IPQ60XX, IPQ807X]
-        SOURCE: [LiBwrt/LibWrt]
+        SOURCE: [XiaoHaiSly/LibWrt]
         BRANCH: [25.12-nss]
         include:
           #编译用户态插件（同架构通用）
@@ -52,9 +52,9 @@ jobs:
       #默认主题
       WRT_THEME: argon
       #默认主机名
-      WRT_NAME: LibWrt
+      WRT_NAME: ImmortalWrt
       #默认WIFI名称
-      WRT_SSID: LibWrt
+      WRT_SSID: ImmortalWrt
       #默认WIFI密码
       WRT_WORD: 12345678
       #默认地址
@@ -73,7 +73,7 @@ jobs:
       #用户态插件
       WRT_FEED_USER: ${{matrix.FEED_USER}}
       #软件源域名
-      WRT_FEED_HOST: &FEED_HOST 'immortalwrt-feed.pages.dev'
+      WRT_FEED_HOST: &FEED_HOST 'immortalwrt-package.pages.dev'
       #排除的内核模块
       WRT_KMOD_EXCLUDE: 'kmod-ath10k-sdio'
 
